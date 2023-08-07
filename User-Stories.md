@@ -43,7 +43,7 @@
 ### Create a New Song
 
 * As a logged in user, I want to be able to post new songs.
-  * When I'm on the `/songs/new` page:
+  * When I'm on the `/new` page:
     * I can write and submit a new song with its title and author.
 
 ### Viewing Songs
@@ -64,17 +64,15 @@
 ### Updating Songs
 
 * As a logged in user, I want to be able to edit my songs by clicking an Edit button associated with the Song on my profile page.
-  * When I'm on the `/profile` or `/profile/:userId/songs`:
+  * When I'm on the `/profile` or `/profile/songs/:songId`:
     * I can click "Edit" to make permanent changes to songs I have posted.
       * So that I can fix any errors I make in my songs.
 
 ### Deleting Songs
 
 * As a logged in user, I want to be able to delete my Songs by clicking a Delete button associated with the Song anywhere on my profile page.
-  * When I'm on the `/profile` or `/songs/:songId`:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
+  * When I'm on the `/profile` or `/profile/songs/:songId`:
+    * I can click "Delete" to permanently delete a Song I have posted.
 
 ### Viewing Comments
 * As a logged in _or_ logged out user, I want to be able to view a songs comments.
