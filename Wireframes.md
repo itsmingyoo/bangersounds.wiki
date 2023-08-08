@@ -11,8 +11,10 @@
 ![Profile](https://i.imgur.com/yrBIHE5.png)
 ## Post New Song Page
 ![NewSong](https://i.imgur.com/1PzN9gW.png)
+AFTER POSTING
+![AfterPost](https://i.imgur.com/cROiZBy.png)
 ## Edit SongId Modal Page
-![EditSong](https://i.imgur.com/xqCBlHn.png)
+![EditSong](https://i.imgur.com/keuHWs0.png)
 ## Delete Song Button and Modal Confirmation
 ![DeleteSong](https://i.imgur.com/nDqQKal.png)
 ![DeleteSongModal](https://i.imgur.com/r9YGHFo.png)
