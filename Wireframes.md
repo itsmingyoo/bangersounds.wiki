@@ -2,15 +2,15 @@
 ## Styling Choices
 
 ## Sign-up Page
-![Signup](https://i.imgur.com/R809eVN.png)
+![Signup](https://i.imgur.com/1BzDoQS.png)
 ## Login Page
-![Login](https://i.imgur.com/ogX3Gsc.png)
+![Login](https://i.imgur.com/Svi9bHH.png)
 ## Home Page View/Discover Songs
-![Home](https://i.imgur.com/hiFNOPV.png)
+![Home](https://i.imgur.com/tkLlfrG.png)
 ## View Profile Page
-![Profile](https://i.imgur.com/O9t53FS.png)
+![Profile](https://i.imgur.com/yrBIHE5.png)
 ## Post New Song Page
-![NewSong](https://i.imgur.com/yKAVSZE.png)
+![NewSong](https://i.imgur.com/1PzN9gW.png)
 ## Edit SongId Modal Page
 ![EditSong](https://i.imgur.com/xqCBlHn.png)
 ## Delete Song Button and Modal Confirmation
