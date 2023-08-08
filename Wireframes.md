@@ -19,9 +19,5 @@ AFTER POSTING
 ![DeleteSong](https://i.imgur.com/nDqQKal.png)
 ![DeleteSongModal](https://i.imgur.com/r9YGHFo.png)
 
-## View Comments Page
-![ViewComments]()
-## Post Comment on a SongId
-![PostComment]()
-## Delete Comment on a SongId
-![DeleteComment]()
+## View, Post, and Delete comment on Song ID Page
+![ViewComments](https://i.imgur.com/jB8zO5m.png)
