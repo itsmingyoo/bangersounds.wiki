@@ -36,20 +36,19 @@
 -   Logs out a user
 
 ### Songs
+`GET /api/home`
 
-`GET /api/discover or /api/home` 
+-   Splash Page
 
--  Discover new songs 
+`GET /api/discover` 
+
+-   Discover new songs
 
 `GET /api/profile/`
 
--   Returns the user's songs, liked songs, and playlists 
+-   Returns the user's songs, liked songs, reposted songs, and playlists 
 
-`GET /api/profile/songs`
-
--   Returns the all the songs that belongs to the user
-
-`POST /api/new/`
+`POST /api/upload/`
 
 -   Creates a new song 
 
@@ -59,7 +58,7 @@
 
 `DELETE /api/profile/songs/:songId`
 
-- Deletes a song
+-   Deletes a song
 
 ### Comments
 
