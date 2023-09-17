@@ -3,7 +3,7 @@
 
 ## Database Schema
 
-![BangerSounds-Flask-Schema](https://i.imgur.com/gImNYG7.png)
+![BangerSounds-Flask-Schema](https://i.imgur.com/yBdT8bg.png)
 
 ## Backend Routes
 
